@@ -1,0 +1,73 @@
+DEFINICIONES Y CONCEPTOS DE LA NOM 001 PARA LIMITES MÁXIMOS PERMISIBLES DE CONTAMINANTES EN CUERPOS DE AGUA EN MÉXICO
+
+3. Términos y definiciones
+Para los efectos de esta Norma se consideran las definiciones contenidas en la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley de Aguas Nacionales y su Reglamento, la Ley Federal de Derechos y la Ley Federal sobre Metrología y Normalización y su Reglamento, así como las siguientes:
+3.1. Acta Circunstanciada:
+Documento que emite la Comisión, la Procuraduría o la Unidad de Verificación en el que se harán constar en forma circunstanciada los hechos u omisiones que se hubiesen presentado durante la diligencia.
+3.2. Aguas pluviales: Aquellas que precipitan de la atmósfera de forma natural, ya sea en forma de lluvias, nieve y/o granizo.
+3.3 Carbono Orgánico Total: Es un indicador de la materia orgánica presente en el agua; también es conocido como la diferencia del carbono total menos el carbono inorgánico en una sola masa; y se conforma de las distintas fracciones como Carbono Orgánico Disuelto, Carbono Orgánico Purgable, Carbono Orgánico Suspendido, y Carbono Orgánico No Purgable.
+3.4. Cianuros: Se refiere a todos los grupos CN- en compuestos cianurados que pueden ser determinados como ion cianuro.
+3.5. Color verdadero: Es el color de la muestra debido a sustancias en forma disuelta, se mide en la muestra una vez que se eliminaron los sólidos suspendidos y pseudocoloidales para ello la muestra será filtrada o centrifugada.
+3.6. Comisión: Comisión Nacional del Agua.
+3.7. Concentración Efectiva Media (CE50): Concentración en la que una sustancia, materiales o mezcla de ellos, en forma pura o combinados en muestras ambientales o de proceso, genere efectos o cambios adversos en el 50% de los organismos de prueba expuestos o en el parámetro biológico seleccionado para evaluar el efecto tóxico.
+3.8. Contaminantes patógenos y parasitarios: Son aquellos microorganismos, quistes y huevos de parásitos que pueden estar presentes en las aguas residuales y que representan un riesgo a la salud humana, flora o fauna. En lo que corresponde a esta Norma Oficial Mexicana sólo se consideran Escherichia coli, Enterococos fecales y los huevos de helmintos.
+3.9. Coordenadas geográficas: Sistema de referencia que permite localizar un punto en la superficie de la tierra y que emplea para ello dos coordenadas angulares, Latitud (norte) y Longitud (oeste), expresadas en grados sexagesimales en sus tres componentes (Grados (°), minutos (´) y segundos (")) y referenciadas al Datum WGS84.
+3.10. Demanda Química de Oxígeno (DQO): La medida del oxígeno consumido por la oxidación de la materia orgánica e inorgánica en una prueba específica.
+3.11. Dictamen de conformidad: Documento emitido por la Procuraduría, o la Unidad de Verificación o por la Comisión que avala el cumplimiento de la presente Norma.
+3.12. Dren: Una estructura artificial destinada al transporte de aguas nacionales y que se encuentra abierta a la atmósfera.
+3.13. Embalse: Vaso de formación artificial que se origina por la construcción de un bordo o cortina o vaso de formación natural, ambos alimentados por uno o varios ríos, o por agua subterránea o pluvial.
+3.14. Emergencia hidroecológica: Es un evento súbito e inesperado de evolución rápida que altera la calidad de un cuerpo de agua nacional y que pone en peligro la salud o la vida en el ecosistema acuático.
+3.15. Entidad de acreditación: Persona moral autorizada en los términos de la Ley Federal sobre Metrología y Normalización para reconocer la competencia técnica y confiabilidad de los organismos de
+certificación, de los laboratorios de prueba, de los laboratorios de calibración y de las unidades de verificación para evaluar la conformidad.
+3.16. Estuario: Es el tramo del curso o corriente de agua bajo la influencia de las mareas que se extiende desde la línea de costa hasta el punto donde la concentración de cloruros en el agua es igual o mayor a 250 mg/L.
+3.17. Fósforo Total: Suma de las concentraciones de fosfatos (ortofosfatos, fosfatos condensados, otros polifosfatos, y fosfatos orgánicos).
+3.18. Grasas y Aceites: Son los compuestos orgánicos constituidos principalmente por ácidos grasos de origen animal y vegetal, así como de hidrocarburos del petróleo que son extraídos de la muestra utilizando hexano como solvente.
+3.19. Infiltración: Acción de introducir aguas residuales tratadas a través del suelo, siempre y cuando su fin no sea la recarga del acuífero de manera directa.
+3.20. Informe de resultados de muestreo y análisis: Aquél que realiza un laboratorio acreditado y aprobado, ya sea en forma física y/o en sistema electrónico que para tal efecto determine la Comisión, en el cual informará el resultado de los análisis realizados en las descargas de aguas residuales.
+3.21. Interesado: Persona física o moral legalmente establecida quien solicita voluntariamente la evaluación de la conformidad de su descarga de aguas residuales con respecto a la presente Norma.
+3.22. Laboratorio: Laboratorio de ensayo o prueba acreditado por una entidad de acreditación y aprobado por la Comisión para la realización de muestreos y análisis a que se refiere esta Norma.
+3.23. Lago y laguna: Vaso de formación natural o cualquier otro tipo de embalse natural que es alimentado por uno o varios ríos o agua subterránea o pluvial. En este concepto no se incluye a las lagunas que se comuniquen permanente o intermitentemente con el mar.
+3.24. Ley: Ley de Aguas Nacionales (LAN).
+3.25. Límite permisible: Valor o intervalo de valores asignado a un parámetro, el cual no debe ser excedido en las aguas residuales descargadas en cuerpos receptores propiedad de la Nación.
+3.26. Metales: Es la suma de las concentraciones de cada uno de los elementos en sus diferentes formas (en solución o disueltos y en suspensión). Para fines de esta norma se consideran los siguientes: Arsénico, Cadmio, Cobre, Cromo, Mercurio, Níquel, Plomo y Zinc.
+3.27. Muestra compuesta: La que resulta de mezclar el número de muestras simples, según lo indicado en la Tabla 5. Para conformar la muestra compuesta, el volumen de cada una de las muestras simples deberá ser proporcional al caudal de la descarga en el momento de su colecta.
+3.28. Muestra simple: La que se colecta por el signatario autorizado en el punto señalado en el permiso de descarga, en día normal de operación que refleje cuantitativa y cualitativamente el o los procesos más representativos de las actividades que generan la descarga, durante el tiempo necesario para completar cuando menos un volumen suficiente para que se lleven a cabo los análisis necesarios para conocer su composición, aforando el caudal descargado en el sitio y en el momento del muestreo.
+3.29. Muestreo: Es el procedimiento mediante el cual un signatario autorizado colecta un volumen de agua residual descargado por el responsable de la descarga a un cuerpo receptor propiedad de la Nación necesario para poder realizar los análisis ya sea en campo o en laboratorio según corresponda a los parámetros contenidos en esta Norma Oficial Mexicana.
+3.30. Nitrógeno Total: Suma de las concentraciones de nitrógeno total Kjeldahl, nitrógeno de nitritos y nitrógeno de nitratos.
+3.31. Parámetro: Variable que se utiliza como referencia para determinar la calidad física, química y/o biológica del agua.
+3.32. Parámetros básicos: En lo que corresponde a esta Norma Oficial Mexicana se consideran los siguientes: grasas y aceites, sólidos suspendidos totales, demanda química de oxígeno, carbono orgánico total, nitrógeno total (suma de las concentraciones de nitrógeno total Kjeldahl, de nitritos y de nitratos, expresadas como mg/L de nitrógeno), fósforo total, temperatura y pH.
+3.33. pH: Concentración de iones Hidrógeno expresada como logaritmo negativo que representa la acidez o alcalinidad del agua.
+3.34. Procuraduría: Procuraduría Federal de Protección al Ambiente (PROFEPA).
+3.35. Promedio Diario (P.D.): Es el valor que resulta del análisis de una muestra compuesta o el resultado del promedio ponderado en función del caudal o de la media geométrica o del promedio aritmético, según corresponda al parámetro conforme a esta Norma Oficial Mexicana.
+3.36. Promedio Mensual (P.M.): Es el valor que resulta de calcular el promedio ponderado en función del caudal de los valores que resulten del análisis de al menos dos muestras compuestas (Promedio Diario) colectadas en un mismo mes calendario. Los caudales que se deben considerar para el citado promedio ponderado serán el resultado del promedio aritmético de los caudales de las muestras simples que conforman cada una de las muestras compuestas.
+3.37. Riego: Es la utilización del agua residual destinada a la superficie de terrenos de cultivos,
+esparcimiento o circulación peatonal, conformada por pastos, arbustos y otros elementos complementarios, exceptuando aquellos supuestos considerados en la NOM-003-SEMARNAT-1997.
+3.38. Secretaría: Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT).
+3.39. Signatario Autorizado: Es la persona autorizada por una Entidad de Acreditación, para realizar el muestreo, firmar y aprobar los informes de ensayo, emitido por el laboratorio.
+3.40. Sólidos Suspendidos Totales: Concentración de partículas que son retenidas en un medio filtrante de microfibra de vidrio, con un diámetro de poro de 1.5 micrómetros.
+3.41. Suelo: Cuerpo receptor de descargas de aguas residuales por riego o infiltración.
+3.42. Suelo cárstico: Aquel de formación caliza, caracterizado por rocas carbonatadas y sulfatadas (calizas, dolomitas y yesos) con oquedades o conductos de disolución producidos por el agua subterránea al circular a través de ella.
+3.43. Toxicidad: Potencial inherente o capacidad de una sustancia para causar efectos adversos en organismos vivos.
+3.44. Toxicidad aguda: Es el efecto adverso que se manifiesta en los organismos de prueba, luego de exponerlos a las muestras problema por una sola vez durante un periodo de tiempo.
+3.45. Trimestre: Es el periodo comprendido por tres meses calendario en el orden siguiente:
+Trimestre
+Periodo
+Primero
+Enero, febrero y marzo
+Segundo
+Abril, mayo y junio
+Tercero
+Julio, agosto y septiembre
+Cuarto
+Octubre, noviembre y diciembre
+
+3.46. Unidad de Toxicidad (UT):
+Forma de expresar el grado de toxicidad de una muestra de la cual no se conoce la concentración de las sustancias que contiene. Es aplicable a descargas y mezclas de agua residual complejas. Se calcula: UT = 100 / CE50. En donde 100 es la concentración inicial de la muestra referida en porciento.
+3.47. Unidades de Verificación:
+La persona física o moral que realiza actos de verificación, acreditada ante una entidad de acreditación y aprobada por la Comisión.
+3.48. Valor Instantáneo (V.I.):
+Es el resultado obtenido del análisis de laboratorio a una muestra simple de agua residual colectada en la descarga, con motivo de una verificación realizada por la Comisión o la Procuraduría del cumplimiento de los parámetros de calidad establecidos en esta norma.
+3.49. Visita de verificación:
+La que se efectúe con el objeto de comprobar el cumplimiento de la presente Norma Oficial Mexicana por la Procuraduría, la Comisión, o una Unidad de Verificación.
+3.50. Zonas marinas mexicanas:
+Son las aguas de los mares territoriales, las aguas marinas interiores, la zona contigua, la zona económica exclusiva, en la extensión y términos que fija la Ley Federal del Mar; así como las lagunas y esteros que se comuniquen permanente o intermitentemente con el mar.
